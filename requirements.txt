@@ -4,3 +4,4 @@ chromadb
 pypdf
 gradio
 python-dotenv
+langchain-community
